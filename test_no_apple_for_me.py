@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Tests for the Apple-Ban Cookie. Run: python3 test_apple_ban_cookie.py"""
+"""Tests for the No Apple For Me. Run: python3 test_no_apple_for_me.py"""
 
-import apple_ban_cookie as ban
+import no_apple_for_me as ban
 
 
 def main():
@@ -9,13 +9,13 @@ def main():
 
     # 1. The generator stamps a dated ban cookie.
     name, value, header = ban.stamp(issued="2027-01-01")
-    assert name == "apple_ban"
+    assert name == "no_apple_for_me"
     assert value == "banned:2027-01-01:apple-store-billing-block"
-    assert header.startswith("apple_ban=banned:2027-01-01")
+    assert header.startswith("no_apple_for_me=banned:2027-01-01")
     passed += 1
 
     # 2. The door turns the carrier away with the message.
-    msg = ban.check("session=abc; apple_ban=%s" % value)
+    msg = ban.check("session=abc; no_apple_for_me=%s" % value)
     assert msg is not None and "BANNED AT THIS DOOR" in msg
     passed += 1
 
@@ -26,12 +26,12 @@ def main():
     passed += 1
 
     # 4. A look-alike value does not trigger the ban.
-    assert ban.check("apple_ban=welcome") is None
+    assert ban.check("no_apple_for_me=welcome") is None
     passed += 1
 
     # 5. The on/off switch: off means nobody is turned away.
     ban.ENABLED = False
-    assert ban.check("apple_ban=%s" % value) is None
+    assert ban.check("no_apple_for_me=%s" % value) is None
     ban.ENABLED = True
     passed += 1
 

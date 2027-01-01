@@ -1,9 +1,9 @@
-APPLE-BAN COOKIE 
+NO APPLE FOR ME 
 
 A cookie for the cookie generator, built on January 1, 2027.
 
 WHAT IT DOES
-The generator stamps the cookie (apple_ban_cookie.py, stamp()). Any
+The generator stamps the cookie (no_apple_for_me.py, stamp()). Any
 the owner app or storefront that calls the door check (check()) reads
 the visitor's cookies, and a visitor carrying the ban cookie is turned
 away with the owner's message on the screen.
@@ -21,13 +21,13 @@ purchase" -- over a charge for goods that were never delivered, and
 would not refund him unless he paid a second time.
 
 THE SWITCH
-ENABLED in apple_ban_cookie.py is the on/off switch. Off means the door
+ENABLED in no_apple_for_me.py is the on/off switch. Off means the door
 check turns nobody away.
 
 FILES
-- apple_ban_cookie.py ....... the generator stamp + the door check
-- apple-ban.cookie .......... a stamped sample cookie
-- test_apple_ban_cookie.py .. the tests (python3 test_apple_ban_cookie.py)
+- no_apple_for_me.py ....... the generator stamp + the door check
+- no-apple-for-me.cookie .......... a stamped sample cookie
+- test_no_apple_for_me.py .. the tests (python3 test_no_apple_for_me.py)
 - CREDITS.txt, FCC-NOTICE.txt, COOKIE-CONSENT.txt
 
 

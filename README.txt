@@ -31,3 +31,11 @@ FILES
 - CREDITS.txt, FCC-NOTICE.txt, COOKIE-CONSENT.txt
 
 
+
+TESTERS WANTED
+This is given away free, and testers are asked for. Take it, stamp the
+cookie, wire the door check into your own app or page, and report what
+happened: did the carrier get turned away, did clean visitors pass,
+did the switch work? Open an issue or a discussion on the GitHub repo
+with your results. Every tester gets thanked by name in the credits,
+per house law.

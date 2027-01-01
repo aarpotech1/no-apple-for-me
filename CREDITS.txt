@@ -1,0 +1,8 @@
+CREDITS — APPLE-BAN COOKIE
+
+Given away free, January 1, 2027. No name on it, by the maker's order:
+anybody who has it can generate the cookie as their own.
+
+Thanked by name: Python, the language this piece stands on, and the
+Python Software Foundation that keeps it. Original code, standard
+library only; nothing copied in.

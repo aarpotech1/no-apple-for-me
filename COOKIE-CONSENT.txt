@@ -1,0 +1,9 @@
+COOKIE CONSENT — APPLE-BAN COOKIE 
+
+This cookie is set only 's own programs, on the owner's own
+pages, and is read only 's own door check. It carries no
+personal information: a ban mark and the date it was issued. Deleting
+the cookie removes the mark from that browser. The on/off switch in
+apple_ban_cookie.py stops the door check from turning anyone away.
+
+
